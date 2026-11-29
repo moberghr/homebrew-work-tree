@@ -3,8 +3,8 @@ class Work < Formula
   homepage "https://github.com/moberghr/cli-work-tree-manager"
   # Points at the published npm tarball. After `npm publish`, update both the
   # version in the URL and the sha256 (see packaging/homebrew/README.md).
-  url "https://registry.npmjs.org/@moberg_hr/work-tree/-/work-tree-2.22.4.tgz"
-  sha256 "d893af69fdfd8d259c37864a5374ef96bacdb3828d9b13dcb0df9f0bf4fe8f38"
+  url "https://registry.npmjs.org/@moberg_hr/work-tree/-/work-tree-2.22.5.tgz"
+  sha256 "2d23d5d8705c0eed1da03feae08b709ef52c9ecc33105d64651dac7b14d49875"
   license "MIT"
 
   depends_on "node"
